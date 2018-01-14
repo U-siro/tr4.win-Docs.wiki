@@ -10,4 +10,4 @@ URL: https://register.tr4.win/api/?action=create&subdomain=*Domain*&content=*Con
 
 *Domain* : It means *XXX*.tr4.win
 
-*Content*: It's vary by domain type. Check it on [Here|https://docs.aws.amazon.com/en_us/Route53/latest/DeveloperGuide/ResourceRecordTypes.html]
+*Content*: It's vary by domain type. Check it on [[Here|https://docs.aws.amazon.com/en_us/Route53/latest/DeveloperGuide/ResourceRecordTypes.html]].
