@@ -1,6 +1,6 @@
 Welcome to the tr4.win-Docs wiki!
 
-**Docs Version: 20180115-00**
+**Docs Version: 20180115-01**
 Pass parameters using POST form data.
 > Base URL: https://register.tr4.win/
 
@@ -17,9 +17,11 @@ URL: htts://register.tr4.win/api/?action=create&subdomain=**Domain**&content=**C
 **Password**: It will be used when You delete domain.
 
 # Delete Domain
-URL: htts://register.tr4.win/api/?action=delete&subdomain=**Domain**&pass=**Password**
+URL: htts://register.tr4.win/api/?action=delete&subdomain=**Domain**&pass=**Password**&type=**Type**
 
 
 *Domain* : It means *XXX*.tr4.win
 
-*Password*: Password when You created domain.
+*Password*: Password when You create domain.
+
+**Type**: Type of record that will deleted.
